@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- ==== FONTAWESOME CDN ==== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- ==== BOOTSTRAP CDN ==== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- ==== CSS CDN ==== -->
+    <link rel="stylesheet" href="styl.css">
+    <!-- ==== RESPONSIVE CDN ==== -->
+     <link rel="stylesheet" href="responsive-syle.css">
+
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand ms-5 logo" href="#"> <img src="./images/UCare logo.PNG" style="height: 60px;" alt=""> UCare</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto me-5 mb-2 mb-lg-0 text-center text-lg-end">
+        <li class="nav-item">
+          <a class="nav-link active ms-4" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active ms-4" aria-current="page" href="#doctors">Doctors</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active ms-4" aria-current="page" href="#appointments">Appointments</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active ms-4" aria-current="page" href="#patients">Patients</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active ms-3" aria-current="page" href="#services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active main-btn text-white px-5 ms-4" aria-current="page" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ===== Banner section ===== -->
+<section id="home" class="top-banner d-flex align-items-center">
+  <div class="overlay"></div> 
+
+  <div class="container position-relative">
+    <div class="row">
+      <div class="col-lg-6 col-md-8">
+        <h1 class="display-5 fw-bold mb-3 text-white">Making Health Care Better Together</h1>
+        <p class="lead text-white">
+          We are dedicated to providing reliable, patient-centered care through advanced medical technologies,
+          experienced professionals, and a commitment to compassion. Your health, our priority every step of the way.
+        </p>
+        <a href="#appointments" class="main-btn mt-3 d-inline-block text-white text-decoration-none">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== HOME Section ===== -->
+ <section id="home">
+    <div class="home-section py-5 text-center">
+  <div class="container">
+    <div class="row justify-content-center gap-5">
+      <div class="text-center">
+    <h3>Welcome to UCare Hospital</h3>
+    <p>Your health, our mission — compassionate care at your service.</p>
+  </div>
+        <div class="col-6">
+            <h3 class="mb-3">Our Mission</h3>
+    <p class="text-justify">
+      Our mission is to provide accessible, affordable, and advanced medical care to every patient.  
+      We strive to create a healing environment built on trust, excellence, and innovation putting patients first, always.
+    </p>
+        </div>
+        <div class="col-6">
+            <h3 class="mb-3">Our Vission</h3>
+    <p>
+      Our mission is to provide accessible, affordable, and advanced medical care to every patient.  
+      We strive to create a healing environment built on trust, excellence, and innovation putting patients first, always.
+    </p>
+        </div>
+    </div>
+  </div>
+</div>
+</section>
+
+
+<!-- ===== DOCTOR Section ===== -->
+<section id="doctors" class="parent-container py-5 my-3 bg-light text-center gap-0">
+  <div class="container position-relative">
+    <h2 class="mb-4 heading">Our Medical Experts</h2>
+    <button id="prevBtn" class="btn btn-white shadow rounded-circle position-absolute top-50 start-0 translate-middle-y">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <div class="doctor-slider d-flex overflow-auto flex-nowrap scroll-smooth" id="doctorSlider">
+      <!-- CARD 1 -->
+      <div class="card me-2 flex-shrink-0" style="min-width: 280px; max-width: 290px;">
+        <img src="/images/dr.ali.jfif" class="card-img-top" alt="Dr. Ali">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. Ali</h5>
+          <p class="fw-semibold text-midnight">Dentist</p>
+          <p class="card-text small text-muted">Caring physician who listens patiently and treats every patient like family.</p>
+          <a href="#" class="btn btn-sm btn-midnight">Book Now</a>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card me-2 flex-shrink-0" style="min-width: 280px; max-width: 290px;">
+        <img src="/images/dr.sara.jpg" class="card-img-top" alt="Dr. Sara">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. Sara</h5>
+          <p class="fw-semibold text-midnight">Cardiologist</p>
+          <p class="card-text small text-muted">Expert in heart-related care with over 10 years of experience.</p>
+          <a href="#" class="btn btn-sm btn-midnight">Book Now</a>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card me-2 flex-shrink-0" style="min-width: 280px; max-width: 290px;">
+        <img src="/images/dr.ahmed.jpg" class="card-img-top" alt="Dr. Ahmed">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. Ahmed</h5>
+          <p class="fw-semibold text-midnight">Neurologist</p>
+          <p class="card-text small text-muted">Passionate about brain and nerve health. Known for patient-centered care.</p>
+          <a href="#" class="btn btn-sm btn-midnight">Book Now</a>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="card me-2 flex-shrink-0" style="min-width: 280px; max-width: 290px;">
+        <img src="/images/dr.ayesha.jfif" class="card-img-top" alt="Dr. Ayesha">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. Ayesha</h5>
+          <p class="fw-semibold text-midnight">Pediatrician</p>
+          <p class="card-text small text-muted">Loves working with children and ensuring their healthy development.</p>
+          <a href="#" class="btn btn-sm btn-midnight">Book Now</a>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="card me-2 flex-shrink-0" style="min-width: 280px; max-width: 290px;">
+        <img src="/images/dr.mehmood.jpg" class="card-img-top" alt="Dr. Mehmood">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. Mehmood</h5>
+          <p class="fw-semibold text-midnight">Orthopedic</p>
+          <p class="card-text small text-muted">Specializes in bones and joints. Dedicated to helping people move better.</p>
+          <a href="#" class="btn btn-sm btn-midnight">Book Now</a>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="card me-2 flex-shrink-0" style="min-width: 280px; max-width: 290px;">
+        <img src="/images/dr.fatima.jpg" class="card-img-top" alt="Dr. Fatima">
+        <div class="card-body text-center">
+          <h5 class="card-title">Dr. Fatima</h5>
+          <p class="fw-semibold text-midnight">Dermatologist</p>
+          <p class="card-text small text-muted">Focused on healthy skin, hair, and nails. Offers personalized skincare plans.</p>
+          <a href="#" class="btn btn-sm btn-midnight">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <button id="nextBtn" class="btn btn-white shadow rounded-circle position-absolute top-50 end-0 translate-middle-y">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+</section>
+
+
+<!-- ===== APPOINTMENT SECTION ===== -->
+<section id="appointments" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="heading">Book an Appointment</h2>
+      <p class="text-muted">Fill out the form below and we’ll get back to you shortly.</p>
+    </div>
+    <form class="row g-3 p-4 rounded bg-white shadow">
+      <div class="col-md-6 mb-3">
+        <input type="text" class="form-control" id="name" placeholder="Full Name *" required>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <input type="email" class="form-control" id="email" placeholder="Email *" required>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <input type="tel" class="form-control" id="phone" placeholder="Phone *" required>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <input type="date" class="form-control" id="date" required>
+      </div>
+
+      <div class="col-md-12 mb-4">
+        <select class="form-select" id="department" required>
+          <option selected disabled>Choose Department *</option>
+          <option>Cardiology</option>
+          <option>Neurology</option>
+          <option>Orthopedics</option>
+          <option>Pediatrics</option>
+          <option>Emergency</option>
+        </select>
+      </div>
+
+      <div class="col-12 text-center">
+        <button type="submit" class="main-btn px-5 py-2">Submit</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+    <!-- ===== PATIENTS ===== -->
+     <section id="patients" class="parent-container" >
+
+         
+        <div class="container my-5">
+  <h3 class="heading mb-4">Patients Record</h3>
+
+  <div class="table-responsive">
+    <table class="table table-striped align-middle text-center">
+      <thead class="">
+        <tr>
+          <th>#</th>
+          <th>Patient Name</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>Department</th>
+          <th>Doctor</th>
+          <th>Admission Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Ali Khan</td>
+          <td>34</td>
+          <td>Male</td>
+          <td>Cardiology</td>
+          <td>Dr. Sara</td>
+          <td>2025-10-10</td>
+          <td><span class="py-1 px-2 border border-success admitted">Admitted</span></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Sana Tariq</td>
+          <td>28</td>
+          <td>Female</td>
+          <td>Dermatology</td>
+          <td>Dr. Fatima</td>
+          <td>2025-10-12</td>
+          <td><span class="py-1 px-2 border border-warning under-review">Under Review</span></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Hamza Mehmood</td>
+          <td>45</td>
+          <td>Male</td>
+          <td>Orthopedics</td>
+          <td>Dr. Mehmood</td>
+          <td>2025-10-14</td>
+          <td><span class="py-1 px-2 border border-danger discharged">Discharged</span></td>
+        </tr>
+        <tr>
+  <td>4</td>
+  <td>Maria Zahra</td>
+  <td>30</td>
+  <td>Female</td>
+  <td>Neurology</td>
+  <td>Dr. Ahmed</td>
+  <td>2025-10-13</td>
+  <td><span class="py-1 px-2 border border-success admitted">Admitted</span></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Junaid Alam</td>
+  <td>52</td>
+  <td>Male</td>
+  <td>Cardiology</td>
+  <td>Dr. Sara</td>
+  <td>2025-10-15</td>
+  <td><span class="py-1 px-2 border border-warning under-review">Under Review</span></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Fatima Riaz</td>
+  <td>24</td>
+  <td>Female</td>
+  <td>Dermatology</td>
+  <td>Dr. Fatima</td>
+  <td>2025-10-16</td>
+  <td><span class="fs-6 py-1 px-2 border border-badge scheduled">Scheduled</span></td>
+</tr>
+
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="row">
+    <h2 class="text-center mb-4">Patients Reviews ⭐</h2>
+  <!-- Card 1 -->
+  <div class="col-12 col-md-4 mb-4">
+    <div class="glass-card p-4">
+      <h5 class="fw-bold mb-2">Ayesha Khan</h5>
+      <p class="text-muted mb-1"><em>“Excellent service! The doctor was kind and professional. Highly recommended.”</em></p>
+      <small class="text-secondary">Visited: Cardiology</small>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="col-12 col-md-4 mb-4">
+    <div class="glass-card p-4">
+      <h5 class="fw-bold mb-2">Hamza Mehmood</h5>
+      <p class="text-muted mb-1"><em>“Very satisfied with my experience. Staff was helpful and attentive throughout.”</em></p>
+      <small class="text-secondary">Visited: Orthopedics</small>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="col-12 col-md-4 mb-4">
+    <div class="glass-card p-4">
+      <h5 class="fw-bold mb-2">Maria Zahra</h5>
+      <p class="text-muted mb-1"><em>“From reception to consultation, everything was smooth. Great environment!”</em></p>
+      <small class="text-secondary">Visited: Neurology</small>
+    </div>
+  </div>
+</div>
+
+        </section>
+
+
+    <!-- ===== SERVICES ===== -->
+        <section id="services" class="py-5 bg-light">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="heading mb-2">Our Services</h2>
+              <p class="text-muted mb-5">We provide a wide range of healthcare services</p>
+            </div>
+            <div class="row text-center">
+
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 p-4 text-center">
+    <div class="mb-3">
+      <i class="fas fa-stethoscope fa-3x text-primary"></i>
+    </div>
+    <h5>General Checkup</h5>
+    <p class="text-muted">Routine health exams to keep your body in top shape and catch issues early.</p>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 p-4 text-center">
+    <div class="mb-3">
+      <i class="fas fa-ambulance fa-3x text-danger"></i>
+    </div>
+    <h5>Emergency</h5>
+    <p class="text-muted">24/7 emergency care with trained professionals and fully equipped facilities.</p>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 p-4 text-center">
+    <div class="mb-3">
+      <i class="fas fa-user-nurse fa-3x text-success"></i>
+    </div>
+    <h5>Nursing Care</h5>
+    <p class="text-muted">Compassionate, professional nursing services for all ages and needs.</p>
+  </div>
+</div>
+
+
+              <div class="col-md-4 mb-4">
+  <div class="card h-100 p-4 text-center">
+    <div class="mb-3">
+      <i class="fas fa-user-md fa-3x text-info"></i>
+    </div>
+    <h5>Specialist Consultation</h5>
+    <p class="text-muted">Meet with experienced specialists in cardiology, neurology, orthopedics, and more.</p>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 p-4 text-center">
+    <div class="mb-3">
+      <i class="fas fa-microscope fa-3x text-warning"></i>
+    </div>
+    <h5>Lab Diagnostics</h5>
+    <p class="text-muted">Advanced lab testing and reporting by certified professionals for accurate diagnosis.</p>
+  </div>
+</div>
+
+<div class="col-md-4 mb-4">
+  <div class="card h-100 p-4 text-center">
+    <div class="mb-3">
+      <i class="fas fa-pills fa-3x text-secondary"></i>
+    </div>
+    <h5>Pharmacy Services</h5>
+    <p class="text-muted">In-house pharmacy with 24/7 access to essential and prescription medications.</p>
+  </div>
+</div>
+
+            </div>
+          </div>
+        </section>
+
+    <!-- ===== CONTACT ===== -->
+<section id="contact" class="py-5 bg-white">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="heading">Contact Us</h2>
+      <p class="text-muted">We're here to answer your questions or book appointments</p>
+    </div>
+<div class="row">
+  <div class="col-md-6 mb-4 contact-map">
+    <div class="row">
+      <div class="col-sm-6">
+        <div class="mb-3">
+          <h5><i class="fas fa-map-marker-alt"></i> Address</h5>
+          <p>123 Health Street, MedCity, State 456789</p>
+        </div>
+        <div class="mb-3">
+          <h5><i class="fas fa-envelope"></i> Email</h5>
+          <p>contact@yourhospital.com</p>
+        </div>
+      </div>
+
+      <div class="col-sm-6">
+        <div class="mb-3">
+          <h5><i class="fas fa-phone"></i> Phone</h5>
+          <p>+92 312 3456789</p>
+        </div>
+        <div class="mb-3">
+          <h5><i class="fas fa-globe"></i> Website</h5>
+           <p>ucare.com</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-4">
+     <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.456149743989!2d67.09300028481463!3d24.906730777085865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f6259064923%3A0x2c6eabacfb4bf470!2sGulshan‑e‑Iqbal%2C%20Karachi%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v170"
+  width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+
+    </div>
+  </div>
+
+
+      <!-- Contact Form -->
+      <div class="col-md-6 mb-4">
+        <form>
+          <div class="form-group mb-4 mt-3">
+            <label for="name" class="mb-2">Your Name *</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group mb-4">
+            <label for="email" class="mb-2">Your Email *</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group mb-4">
+            <label for="message" class="mb-2">Your Message *</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="form-btn main-btn mt-2">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===== FOOTER ===== -->
+<section id="footer">
+    <div class="container-fluid footer">
+        <div class="row justify-content-center text-center">
+            <div class="col-md-12 mb-3">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div class="col-sm-12">
+                <div class="footer-copy text-center">
+                    <p class="fs-4"><img src="/images/UCare logo.PNG" style="height: 30px; width: 30px;" alt=""> UCare Hospital</p>
+                    <p>Copyright © 2025 All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <button id="backToTop" title="Go to top">
+            ↑
+        </button>
+    </div>
+</section>
+
+
+    <!-- ==== BOOTSTRAP CDN ==== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" ></script>
+    <!-- ==== Script tag ==== -->
+    <script src="script.js"></script>
+</body>
+</html>
